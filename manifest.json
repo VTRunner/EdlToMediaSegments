@@ -4,9 +4,17 @@
         "guid": "bbc965f4-1261-4cfc-ac0e-29244971097d",
         "name": "EdlToMediaSegments",
         "description": "Converts EDL files to Media Segments for automatic skipping in playback.",
-        "owner": "rrhett",
+        "owner": "VTRunner",
         "overview": "Convert EDL files to Media Segments",
         "versions": [
+            {
+                "version": "1.0.0.3",
+                "checksum": "6E744AD2906C78B23E6D7C93FD7FBD54",
+                "changelog": "Updates to support Jellyfin server v12.0.0 and .NET 10.0",
+                "targetAbi": "12.0.0.0",
+                "sourceUrl": "https://github.com/vtrunner/EdlToMediaSegments/releases/download/v1.0.0.3/EdlToMediaSegments-v1.0.0.3.zip",
+                "timestamp": "2026-09-10T06:00:00-04:00"
+            },            
             {
                 "version": "1.0.0.2",
                 "checksum": "3C1A9E68E9ACE149C8E03EE08D64A612",

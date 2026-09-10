@@ -87,4 +87,10 @@ public class EdlToMediaSegmentsProvider(
     }
 
     private static long ConvertToTicks(double seconds) => (long)(seconds * TimeSpan.TicksPerSecond);
+
+    public Task CleanupExtractedData(Guid itemId, CancellationToken cancellationToken)
+    {
+        logger.LogDebug("EDLToMediaSegments: CleanupExtractedData called for {itemId} - no cached analysis data to clean up.", itemId);
+        return Task.CompletedTask;
+    }
 }
