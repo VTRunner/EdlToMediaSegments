@@ -1,3 +1,4 @@
+using System.Globalization;
 using Jellyfin.Database.Implementations.Enums;
 using MediaBrowser.Controller.Entities;
 using MediaBrowser.Controller.MediaSegments;
@@ -58,7 +59,9 @@ public class EdlToMediaSegmentsProvider(
                 continue;
             }
 
-            if (!double.TryParse(parts[0], out var start) || !double.TryParse(parts[1], out var stop) || !int.TryParse(parts[2], out var action))
+            if (!double.TryParse(parts[0], NumberStyles.Float, CultureInfo.InvariantCulture, out var start)
+                || !double.TryParse(parts[1], NumberStyles.Float, CultureInfo.InvariantCulture, out var stop)
+                || !int.TryParse(parts[2], out var action))
             {
                 logger.LogWarning("EDL line '{Line}' has invalid format. Start='{Start}', Stop='{Stop}', Action='{Action}'", line, parts[0], parts[1], parts[2]);
                 continue;
