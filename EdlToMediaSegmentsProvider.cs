@@ -84,7 +84,7 @@ public class EdlToMediaSegmentsProvider(
                 StartTicks = ConvertToTicks(start),
                 EndTicks = ConvertToTicks(stop)
             });
-            logger.LogDebug("EDL line '{Line}' has invalid format. Start='{Start}', Stop='{Stop}', Action='{Action}', StartParsed='{StartParsed}', StopParsed='{StopParsed}'", line, start, stop, action, ConvertToTicks(start), ConvertToTicks(stop));
+            logger.LogDebug("EDL line '{Line}' will be added. Start='{Start}', Stop='{Stop}', Action='{Action}', StartParsed='{StartParsed}', StopParsed='{StopParsed}'", line, start, stop, action, ConvertToTicks(start), ConvertToTicks(stop));
         }
 
         return segments;
